@@ -1,0 +1,17 @@
+{
+  "name": "dtmg-weather-posts-block",
+  "version": "1.0.3",
+  "private": true,
+  "description": "Gutenberg block with two selected posts and OpenWeatherMap snippet.",
+  "scripts": {
+    "start": "wp-scripts start --webpack-src-dir=src --output-path=build",
+    "build": "wp-scripts build --webpack-src-dir=src --output-path=build",
+    "format": "wp-scripts format",
+    "lint:js": "wp-scripts lint-js",
+    "lint:css": "wp-scripts lint-style"
+  },
+  "devDependencies": {
+    "@wordpress/scripts": "^30.0.0"
+  },
+  "author": "Oleh Pyrkha"
+}

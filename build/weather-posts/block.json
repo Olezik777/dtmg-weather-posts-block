@@ -1,0 +1,57 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "dtmg/weather-posts",
+  "version": "1.0.3",
+  "title": "Weather Posts",
+  "category": "widgets",
+  "icon": "cloud",
+  "description": "Displays two selected posts and a cached weather snippet.",
+  "textdomain": "dtmg-weather-posts",
+  "supports": {
+    "html": false,
+    "align": [
+      "wide",
+      "full"
+    ],
+    "spacing": {
+      "margin": true,
+      "padding": true
+    }
+  },
+  "attributes": {
+    "postIds": {
+      "type": "array",
+      "default": []
+    },
+    "latitude": {
+      "type": "string",
+      "default": "52.2297"
+    },
+    "longitude": {
+      "type": "string",
+      "default": "21.0122"
+    },
+    "weatherFields": {
+      "type": "object",
+      "default": {
+        "location": true,
+        "temperature": true,
+        "feelsLike": true,
+        "condition": true,
+        "humidity": true,
+        "pressure": true,
+        "windSpeed": true,
+        "sunrise": true,
+        "sunset": true
+      }
+    },
+    "align": {
+      "type": "string",
+      "default": "wide"
+    }
+  },
+  "editorScript": "file:./index.js",
+  "style": "file:./style-index.css",
+  "editorStyle": "file:./index.css"
+}

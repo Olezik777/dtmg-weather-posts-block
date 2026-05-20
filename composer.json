@@ -1,0 +1,22 @@
+{
+  "name": "dtmg/weather-posts-block",
+  "description": "Custom Gutenberg block with post cards and cached OpenWeatherMap integration.",
+  "type": "wordpress-plugin",
+  "license": "GPL-2.0-or-later",
+  "autoload": {
+    "psr-4": {
+      "DTMG\\WeatherPostsBlock\\": "includes/"
+    }
+  },
+  "require": {
+    "php": ">=7.4"
+  },
+  "scripts": {
+    "phpcs": "phpcs --standard=WordPress includes dtmg-weather-posts-block.php"
+  },
+  "authors": [
+    {
+      "name": "Oleh Pyrkha"
+    }
+  ]
+}
