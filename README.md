@@ -65,3 +65,4 @@ The next frontend AJAX request will fetch fresh weather data from OpenWeatherMap
 - Weather data is requested through `admin-ajax.php` using the `dtmg_get_weather` action.
 - Coordinates are validated server-side.
 - Frontend markup is rendered with PHP for content freshness and safer output.
+# dtmg-weather-posts-block
